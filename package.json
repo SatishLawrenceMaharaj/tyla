@@ -1,0 +1,1 @@
+{"name":"little-heart","version":"1.0.0","private":true,"description":"An interactive, personal apology letter","type":"module","engines":{"node":"22.x"},"scripts":{"dev":"node server.js","start":"node server.js","build":"node scripts/check.js","test":"node --test"}}
